@@ -79,7 +79,7 @@ export default function LandingPage() {
         },
       ]}
       enableKpiAnimation={true}
-      imageSrc="http://img.b2bpic.net/free-photo/old-wooden-dock-sea-sunlight-sunset_181624-39634.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/old-wooden-dock-sea-sunlight-sunset_181624-39634.jpg?_wi=1"
       mediaAnimation="blur-reveal"
       avatars={[
         {
@@ -146,7 +146,7 @@ export default function LandingPage() {
           title: "Guest Rating",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263572.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263572.jpg?_wi=1"
       mediaAnimation="slide-up"
       metricsAnimation="blur-reveal"
     />
@@ -175,7 +175,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/old-wooden-dock-sea-sunlight-sunset_181624-39634.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/old-wooden-dock-sea-sunlight-sunset_181624-39634.jpg?_wi=2",
           imageAlt: "luxury hotel bedroom suite lake view",
         },
         {
@@ -195,7 +195,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263572.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263572.jpg?_wi=2",
           imageAlt: "luxury hotel bedroom suite lake view",
         },
         {
@@ -215,7 +215,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-luxury-bedroom-suite-resort-hotel-with-twin-bed-living_105762-2018.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-luxury-bedroom-suite-resort-hotel-with-twin-bed-living_105762-2018.jpg?_wi=1",
           imageAlt: "luxury hotel bedroom suite lake view",
         },
       ]}
@@ -265,7 +265,7 @@ export default function LandingPage() {
           price: "$120",
           rating: 4,
           reviewCount: "30",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-luxury-bedroom-suite-resort-hotel-with-twin-bed-living_105762-2018.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-rendering-luxury-bedroom-suite-resort-hotel-with-twin-bed-living_105762-2018.jpg?_wi=2",
         },
         {
           id: "5",

@@ -9,7 +9,7 @@ import FooterBase from '@/components/sections/footer/FooterBase';
 import HeroSplitKpi from '@/components/sections/hero/HeroSplitKpi';
 import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaAbout';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
-import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
+import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
 import TestimonialCardThirteen from '@/components/sections/testimonial/TestimonialCardThirteen';
 import { Award, Star, Utensils, Coffee, Droplets, Sun, Compass, Anchor } from "lucide-react";
@@ -108,15 +108,15 @@ export default function LandingPage() {
   </div>
 
   <div id="products" data-section="products">
-      <ProductCardTwo
+      <ProductCardThree
       animationType="slide-up"
       textboxLayout="default"
       gridVariant="uniform-all-items-equal"
       useInvertedBackground={true}
       products={[
-        { id: "1", brand: "Standard", name: "Harbor View Suite", price: "$150", rating: 5, reviewCount: "24", imageSrc: "http://img.b2bpic.net/free-photo/bed-arrangements-still-life_23-2150533028.jpg" },
-        { id: "2", brand: "Premium", name: "Lakeside Villa", price: "$250", rating: 5, reviewCount: "18", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-smiling-young-woman-sitting-bed-stretching_23-2148033319.jpg" },
-        { id: "3", brand: "Deluxe", name: "Presidential Suite", price: "$400", rating: 5, reviewCount: "12", imageSrc: "http://img.b2bpic.net/free-photo/interior-design-neoclassical-style-with-furnishings-decor_23-2151199304.jpg" }
+        { id: "1", name: "Harbor View Suite", price: "$150", imageSrc: "http://img.b2bpic.net/free-photo/bed-arrangements-still-life_23-2150533028.jpg", priceButtonProps: { text: "Book Now", href: "#contact" } },
+        { id: "2", name: "Lakeside Villa", price: "$250", imageSrc: "http://img.b2bpic.net/free-photo/beautiful-smiling-young-woman-sitting-bed-stretching_23-2148033319.jpg", priceButtonProps: { text: "Book Now", href: "#contact" } },
+        { id: "3", name: "Presidential Suite", price: "$400", imageSrc: "http://img.b2bpic.net/free-photo/interior-design-neoclassical-style-with-furnishings-decor_23-2151199304.jpg", priceButtonProps: { text: "Book Now", href: "#contact" } }
       ]}
       title="Our Luxurious Accommodations"
       description="Choose from a range of exquisitely designed rooms and suites tailored for your ultimate comfort."
